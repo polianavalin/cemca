@@ -1,0 +1,30 @@
+z\html, body {
+  margin: 5%;
+  padding: 0;
+background:pink;
+}
+h1{
+ color:purple;
+text-align:center;
+}
+p{
+  color:rgb(460,10,100);
+}
+canvas {
+  display: block;
+}
+
+
+img{
+  width:50%
+  margin-left:10%;
+  border:solid;
+  border-color:purple
+  border-radius:60%
+}
+a{
+color:red;
+border:;
+  border-radius:100%;
+}
+  
